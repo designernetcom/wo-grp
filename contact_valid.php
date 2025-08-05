@@ -55,8 +55,8 @@ if($error=="")
       
         $mail->Host = "smtp.gmail.com";              // Specify main and backup SMTP servers
         $mail->SMTPAuth = true;                               // Enable SMTP authentication
-        $mail->Username = 'designernetcom@gmail.com';                 // SMTP username
-        $mail->Password = 'ghyawntdxubcnkhr';                           // SMTP password
+        $mail->Username = 'enquiryformnetcom@gmail.com';                 // SMTP username
+        $mail->Password = 'wtglpiuuhfqjgfdu';                           // SMTP password
         $mail->SMTPSecure = 'ssl';                            // Enable TLS encryption, `ssl` also accepted
         $mail->Port = 465;                                    // TCP port to connect to
       //  $mail->Port = 587;                                    // TCP port to connect to
