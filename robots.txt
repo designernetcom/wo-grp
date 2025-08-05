@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: 
+
+https://www.wogroup.in/sitemap.xml
